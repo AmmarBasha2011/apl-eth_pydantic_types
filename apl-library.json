@@ -1,0 +1,20 @@
+{
+  "name": "eth_pydantic_types",
+  "package": "eth-pydantic-types",
+  "version": "1.0.0",
+  "title": "مكتبة eth_pydantic_types للغة APL",
+  "description": "مكتبة eth_pydantic_types للغة APL. كلمات عربية للغة APL تلف حزمة eth_pydantic_types.",
+  "entry": "eth_pydantic_types_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "eth-pydantic-types"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "eth_pydantic_types"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-eth_pydantic_types"
+}
