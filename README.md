@@ -1,3 +1,5 @@
+Last updated: 2026-12-13
+
 # مكتبة eth_pydantic_types للغة APL
 
 مكتبة eth_pydantic_types للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `eth_pydantic_types`.
